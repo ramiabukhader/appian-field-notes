@@ -15,7 +15,7 @@ of four correct-looking process designs survives real volume.
 
 These notes are the second kind of knowledge. They assume you already know the platform.
 
-## What's here
+## Planned topics
 
 **Data and record design** — record types, sourcing decisions, relationships, and the modelling
 choices that are cheap to make and expensive to reverse.
@@ -51,5 +51,5 @@ were verified against.
 
 ## Status
 
-Early. Notes are added as they are written, not as placeholders — an empty section here means the
-note does not exist yet, not that it is missing.
+Early. No notes are published yet; the topics above are planned, and notes are added as they are
+written, not as placeholders.
